@@ -68,7 +68,7 @@ window.PLATAFORMA = {
                 "4 estilos de cor: Rosa, Lilás, Menta e Cru",
                 "Guia passo a passo em PDF"],
         preco: "R$ 17,00", de: "",
-        link: "",   // cole aqui o link de checkout deste produto. Vazio = botão "Em breve"
+        link: "https://appdigitalhub.com.br/c/44D7652F",
         botao: "Quero este kit",
         capa: "img/loja-kit-embalagem.webp" }
       /* , { id: "novo", icone: "🎁", titulo: "Nome do produto", desc: "Descrição curta.",
