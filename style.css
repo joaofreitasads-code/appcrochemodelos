@@ -232,3 +232,25 @@ details.ac li{margin-bottom:5px}
   .bloco,.card,.ficha div{box-shadow:none}
   .rec-foto{max-width:200px}
 }
+
+/* loja */
+.loja-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:20px;align-items:stretch}
+.prod{background:var(--card);border:1px solid var(--borda);border-radius:22px;box-shadow:var(--sombra);overflow:hidden;display:flex;flex-direction:column}
+.prod.dest{border:2px solid var(--rosa);box-shadow:var(--sombra2)}
+.prod-capa{position:relative;display:flex;justify-content:center;align-items:center;height:190px;background:linear-gradient(135deg,#f6dce7,#e9d8f0);padding:16px}
+.prod-capa img{width:118px;height:118px;object-fit:cover;border-radius:18px;border:4px solid #fff;box-shadow:0 8px 18px rgba(110,58,122,.22);margin:0 -14px;transform:rotate(calc((var(--k) - 1) * 6deg)) translateY(calc(var(--k) * 0px));position:relative;z-index:calc(5 - var(--k))}
+.prod-capa img:nth-child(2){z-index:9;width:134px;height:134px}
+.selo{position:absolute;top:12px;left:12px;background:var(--mag);color:#fff;font-weight:800;font-size:12px;padding:5px 12px;border-radius:20px;z-index:20}
+.prod-corpo{padding:20px 22px 24px;display:flex;flex-direction:column;flex:1}
+.prod-i{font-size:28px}
+.prod-corpo h3{font-size:22px;margin:4px 0 6px}
+.prod-corpo p{color:var(--suave);font-size:15px}
+.prod-corpo ul{list-style:none;margin:12px 0 4px}
+.prod-corpo li{font-size:14.5px;padding:3px 0 3px 24px;position:relative}
+.prod-corpo li:before{content:"✓";position:absolute;left:0;color:var(--verde);font-weight:800}
+.prod-preco{margin:auto 0 14px;padding-top:16px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.prod-preco b{font-family:var(--tit);font-size:34px;color:var(--mag);line-height:1}
+.prod-preco s{color:var(--suave)}.prod-preco small{color:var(--suave);font-size:13px}
+.prod-corpo .btn{text-align:center;justify-content:center}
+.prod.breve{background:transparent;border:2px dashed var(--borda);box-shadow:none;justify-content:center;text-align:center}
+.prod.breve .prod-corpo{flex:0;align-items:center}

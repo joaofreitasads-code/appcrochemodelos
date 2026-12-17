@@ -157,6 +157,25 @@ V.bonus = function(){
   return '<div class="sec-cab"><h2><span class="estrela">🎁</span>Bônus Exclusivos</h2></div><p class="res-info" style="margin-bottom:18px">Materiais extras do seu plano para fazer, presentear e vender melhor.</p><div class="bonus-grid">'+cards+up+'</div>';
 };
 
+V.loja = function(){
+  var L = CFG.loja || {}, P = L.produtos || [];
+  var cards = P.map(function(p){
+    var fotos = (p.fotos||[]).filter(function(i){return BYID[i];}).slice(0,3).map(function(i,k){
+      return '<img src="img/r/'+i+'.webp" alt="" loading="lazy" style="--k:'+k+'">'; }).join('');
+    return '<article class="prod'+(p.destaque?' dest':'')+'">'+
+      (fotos ? '<div class="prod-capa">'+fotos+(p.selo?'<span class="selo">'+esc(p.selo)+'</span>':'')+'</div>' : '')+
+      '<div class="prod-corpo"><div class="prod-i">'+(p.icone||'🛍️')+'</div><h3>'+esc(p.titulo)+'</h3><p>'+esc(p.desc||'')+'</p>'+
+      (p.itens&&p.itens.length ? '<ul>'+p.itens.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul>' : '')+
+      '<div class="prod-preco">'+(p.de?'<s>'+esc(p.de)+'</s>':'')+'<b>'+esc(p.preco||'')+'</b><small>pagamento único</small></div>'+
+      (p.link ? '<a class="btn" href="'+esc(p.link)+'" target="_blank" rel="noopener">'+esc(p.botao||'Comprar')+' →</a>' : '<span class="btn off">Em breve</span>')+
+      '</div></article>';
+  }).join('');
+  var breve = '<article class="prod breve"><div class="prod-corpo"><div class="prod-i">🧵</div><h3>Novidades a caminho</h3><p>Estamos preparando novos materiais para a loja. Volte aqui em breve.</p></div></article>';
+  return '<div class="sec-cab"><h2><span class="estrela">🛍️</span>'+esc(L.titulo||'Loja')+'</h2></div><p class="res-info" style="margin-bottom:18px">'+esc(L.sub||'')+'</p>'+
+    '<div class="loja-grid">'+cards+breve+'</div>'+
+    '<p class="res-info" style="margin-top:22px">O pagamento é feito em ambiente seguro de checkout, em nova aba. Dúvidas? Fale com o <a href="#suporte">suporte</a>.</p>';
+};
+
 V.materiais = function(){
   return '<div class="sec-cab"><h2><span class="estrela">🧶</span>Materiais e Dicas</h2></div><div class="acc">'+
   '<details class="ac" open><summary>Materiais básicos</summary><div class="cx"><table><thead><tr><th>Material</th><th>Para que serve e como escolher</th></tr></thead><tbody>'+

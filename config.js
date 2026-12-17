@@ -36,5 +36,29 @@ window.PLATAFORMA = {
       desc: "Flores e apliques delicados para enfeitar e personalizar.", url: "" },
     { id: "bolsinhas", icone: "👜", titulo: "Mini Bolsinhas e Porta-moedas",
       desc: "Pecinhas funcionais e fofas para complementar sua coleção.", url: "" }
-  ]
+  ],
+
+  /* LOJA (aba "Loja" do menu). Cada produto abre o checkout em nova aba.
+     Para adicionar um produto, copie um bloco e preencha. Sem "link", o botão vira "Em breve".
+     "fotos" = ids de receitas (ex.: "b14", "c01", "p05") usadas como capa. */
+  loja: {
+    titulo: "Loja Pontinho & Linha",
+    sub: "Materiais para quem quer ir além das receitas.",
+    produtos: [
+      { id: "metodo", destaque: true, selo: "Destaque", icone: "🚀",
+        titulo: "Método Chaveirinhos Lucrativos",
+        desc: "Da primeira peça à primeira encomenda: um plano prático para divulgar e vender seus chaveirinhos.",
+        itens: ["Guia em PDF com plano de ação de 7 dias",
+                "Catálogo editável para WhatsApp",
+                "Mensagens prontas para clientes",
+                "Artes editáveis para Instagram (feed e stories)",
+                "Kits e combos, embalagem e produção em lote"],
+        preco: "R$ 37,00", de: "",
+        link: "https://appdigitalhub.com.br/c/A7904C5C",
+        botao: "Quero este material",
+        fotos: ["b14", "c01", "p05"] }
+      /* , { id: "novo", icone: "🎁", titulo: "Nome do produto", desc: "Descrição curta.",
+             itens: [], preco: "R$ 00,00", link: "https://...", botao: "Comprar", fotos: ["b02"] } */
+    ]
+  }
 };
