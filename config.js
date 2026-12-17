@@ -56,7 +56,21 @@ window.PLATAFORMA = {
         preco: "R$ 37,00", de: "",
         link: "https://appdigitalhub.com.br/c/A7904C5C",
         botao: "Quero este material",
-        fotos: ["b14", "c01", "p05"] }
+        fotos: ["b14", "c01", "p05"] },
+      { id: "kit-embalagem", icone: "🎁",
+        titulo: "Kit de Embalagem Premium",
+        desc: "Deixe seus chaveirinhos com cara de presente: moldes de caixinha e saquinho, cartões de agradecimento e adesivos lacre, tudo editável.",
+        itens: ["Caixinha com tampa em 2 tamanhos (P e M)",
+                "Saquinho tipo envelope em 2 tamanhos",
+                "Cartões de agradecimento, com cuidados da peça no verso",
+                "Adesivos lacre redondos",
+                "Arquivos editáveis (PPTX) e PDFs prontos para imprimir",
+                "4 estilos de cor: Rosa, Lilás, Menta e Cru",
+                "Guia passo a passo em PDF"],
+        preco: "R$ 17,00", de: "",
+        link: "",   // cole aqui o link de checkout deste produto. Vazio = botão "Em breve"
+        botao: "Quero este kit",
+        capa: "img/loja-kit-embalagem.webp" }
       /* , { id: "novo", icone: "🎁", titulo: "Nome do produto", desc: "Descrição curta.",
              itens: [], preco: "R$ 00,00", link: "https://...", botao: "Comprar", fotos: ["b02"] } */
     ]

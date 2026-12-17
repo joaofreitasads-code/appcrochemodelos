@@ -163,7 +163,8 @@ V.loja = function(){
     var fotos = (p.fotos||[]).filter(function(i){return BYID[i];}).slice(0,3).map(function(i,k){
       return '<img src="img/r/'+i+'.webp" alt="" loading="lazy" style="--k:'+k+'">'; }).join('');
     return '<article class="prod'+(p.destaque?' dest':'')+'">'+
-      (fotos ? '<div class="prod-capa">'+fotos+(p.selo?'<span class="selo">'+esc(p.selo)+'</span>':'')+'</div>' : '')+
+      (p.capa ? '<div class="prod-capa img"><img src="'+esc(p.capa)+'" alt="" loading="lazy">'+(p.selo?'<span class="selo">'+esc(p.selo)+'</span>':'')+'</div>' : '')+
+      (!p.capa && fotos ? '<div class="prod-capa">'+fotos+(p.selo?'<span class="selo">'+esc(p.selo)+'</span>':'')+'</div>' : '')+
       '<div class="prod-corpo"><div class="prod-i">'+(p.icone||'🛍️')+'</div><h3>'+esc(p.titulo)+'</h3><p>'+esc(p.desc||'')+'</p>'+
       (p.itens&&p.itens.length ? '<ul>'+p.itens.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul>' : '')+
       '<div class="prod-preco">'+(p.de?'<s>'+esc(p.de)+'</s>':'')+'<b>'+esc(p.preco||'')+'</b><small>pagamento único</small></div>'+

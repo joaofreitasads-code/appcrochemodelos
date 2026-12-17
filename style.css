@@ -254,3 +254,5 @@ details.ac li{margin-bottom:5px}
 .prod-corpo .btn{text-align:center;justify-content:center}
 .prod.breve{background:transparent;border:2px dashed var(--borda);box-shadow:none;justify-content:center;text-align:center}
 .prod.breve .prod-corpo{flex:0;align-items:center}
+
+.prod-capa.img{padding:0;height:auto;background:#fbeff3}.prod-capa.img img{width:100%;height:auto;margin:0;border:0;border-radius:0;box-shadow:none;transform:none}
