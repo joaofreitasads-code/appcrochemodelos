@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pontinho &amp; Linha · Área de Receitas</title>
+<meta name="claude:search" content="Plataforma de acesso (área de membros) com mais de 100 receitas de chaveirinhos de crochê da Pontinho &amp; Linha. Menu lateral roxo, busca, banner, categorias coloridas e cards com fotos; cada receita tem passo a passo volta a volta, favoritos, bônus e dicas.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side" id="side">
+    <a class="logo" href="#inicio" aria-label="Pontinho &amp; Linha"><img src="img/logo-crop.png" alt="Pontinho &amp; Linha" width="306" height="143"></a>
+    <nav class="menu" id="menu">
+      <a href="#inicio" data-r="inicio"><i>🏠</i>Início</a>
+      <a href="#receitas" data-r="receitas"><i>📖</i>Receitas</a>
+      <a href="#categorias" data-r="categorias"><i>▦</i>Categorias</a>
+      <a href="#bonus" data-r="bonus"><i>🎁</i>Bônus Exclusivos</a>
+      <a href="#favoritos" data-r="favoritos"><i>♡</i>Favoritos <span class="cnt" id="cntFav"></span></a>
+      <a href="#materiais" data-r="materiais"><i>🧶</i>Materiais e Dicas</a>
+      <a href="#suporte" data-r="suporte"><i>🎧</i>Suporte</a>
+    </nav>
+    <div class="side-deco"><img src="img/deco.webp" alt="" loading="lazy"></div>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+
+  <div class="main">
+    <header class="top">
+      <button class="burger" id="burger" aria-label="Abrir menu">☰</button>
+      <div class="search">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#6e3a7a" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input id="q" type="search" placeholder="Buscar receitas, modelos ou categorias..." autocomplete="off">
+        <div class="sugg" id="sugg" hidden></div>
+      </div>
+      <div class="top-right">
+        <button class="ic" id="btnBell" aria-label="Avisos">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#7a3f8a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 10-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 01-3.4 0"/></svg>
+          <span class="dot" id="dotBell"></span>
+        </button>
+        <button class="avatar" id="btnUser" aria-label="Minha conta">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="#fff"><circle cx="12" cy="8" r="4.2"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7z"/></svg>
+        </button>
+        <div class="pop" id="popBell" hidden>
+          <b>Avisos</b>
+          <p>🎉 Bem-vinda à sua área de receitas! Aqui estão todas as 102 receitas do seu plano.</p>
+          <p>🎁 Confira os <a href="#bonus">Bônus Exclusivos</a> do seu plano.</p>
+          <p>💡 Toque no ♡ das receitas que você mais gostou para achá-las rápido em <a href="#favoritos">Favoritos</a>.</p>
+        </div>
+        <div class="pop" id="popUser" hidden>
+          <b>Minha conta</b>
+          <p>Seu acesso é vitalício. Suas receitas favoritas e as que você já fez ficam salvas neste aparelho.</p>
+          <div class="prog"><div id="progBar"></div></div>
+          <small id="progTxt"></small>
+          <button class="link" id="btnReset">Limpar favoritos e progresso</button>
+        </div>
+      </div>
+    </header>
+    <main id="view" tabindex="-1"></main>
+    <footer class="foot">Pontinho &amp; Linha · Receitas de Chaveirinhos de Crochê · Material de uso pessoal. Não compartilhe seu acesso.</footer>
+  </div>
+</div>
+<script src="data.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
